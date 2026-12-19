@@ -1,25 +1,21 @@
+<img src="assets/molly.png" alt="Molly" width="80">
+
 # Molly
 
-Molly is an agent development environment for macOS: a desktop app that runs your coding agents side by side in one window, so you can approve what they do, review every change, and merge.
+Run coding agents side by side on your Mac and review their changes in one window.
 
-[Website](https://trymollyai.com) · [Changelog](https://trymollyai.com/changelog) · [Releases](https://github.com/ChloeVPin/Molly-releases/releases)
+## Install
 
-This repository holds release notes and screenshots. Molly is closed source; builds are in Releases.
+**[Download Molly 0.2.0 for Apple silicon](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.2.0/Molly-0.2.0-Apple-Silicon.dmg)** · macOS 13 or later · [Release notes](release-notes/0.2.0/)
 
-## Download
+Open the disk image and drag Molly into Applications. This build is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks the first launch, review [Apple’s guidance](https://support.apple.com/en-us/102445) before choosing **Open Anyway** in System Settings → Privacy & Security.
 
-Apple silicon and Intel Macs, macOS 13 or later. Get the latest build from [Releases](https://github.com/ChloeVPin/Molly-releases/releases).
+On an Intel Mac? [Download Molly 0.1.2 for Intel](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.1.2/Molly-0.1.2-Intel.dmg).
 
-Builds are not signed or notarized by Apple yet, so the first open needs **Open Anyway** in System Settings → Privacy & Security.
+## Usage
 
-## What it does
+Open a project, choose an agent, and give it a task. Split the workspace to keep a fix, its tests, and the release notes in view together.
 
-- One chat per task, each with its own agent, model, and Git worktree
-- Works with Codex, Claude, Cursor, Antigravity, Grok, Droid, Kilo, OpenCode, and Pi
-- Approval modes, diff review with line comments, checkpoints, and pull requests
-- A terminal, files, and browser in each chat, plus scheduled tasks
-- Free, no account, and local-first: chats and history stay on your machine
+<img src="release-notes/0.2.0/workspace.png" alt="Four Molly chats working on a login fix, dark mode, tests, and release notes" width="480">
 
-## Notes
-
-Release notes live in [`release-notes/`](release-notes/). Feedback: hello@trymollyai.com · [Discord](https://discord.gg/SW83FxMm6J)
+[Website](https://trymollyai.com) · [All releases](https://github.com/ChloeVPin/Molly-releases/releases) · [Discord](https://discord.gg/SW83FxMm6J) · [Support](mailto:hello@trymollyai.com)
