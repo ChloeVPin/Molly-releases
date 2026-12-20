@@ -1,8 +1,10 @@
 # Molly 0.2.0
 
-**[Download Molly for Apple silicon](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.2.0/Molly-0.2.0-Apple-Silicon.dmg)** · macOS 13 or later · [Checksums](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.2.0/SHA256SUMS.txt)
+**Already installed the original 0.2.0?** Download the replacement DMG below and reinstall it manually. The version number is unchanged, so Check for Updates won’t offer this fix. Discard any earlier installer.
 
-Molly 0.2.0 brings your coding agents into a native Mac workspace. Keep one chat in focus or split the window to follow several tasks at once.
+**[Apple silicon](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.2.0/Molly-0.2.0-Apple-Silicon.dmg)** · **[Intel Mac](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.2.0/Molly-0.2.0-Intel.dmg)** · macOS 13 or later · [Checksums](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.2.0/SHA256SUMS.txt)
+
+**Goodbye, Electron. Hello, Rune.** We rewrote Molly in Rust and rebuilt every screen with Rune. Keep one chat in focus or split the window to follow several tasks at once.
 
 ![A sample Molly chat showing a plan, a test failure, and a command waiting for approval](review.png)
 
@@ -15,10 +17,12 @@ Molly 0.2.0 brings your coding agents into a native Mac workspace. Keep one chat
 
 ## Installing 0.2.0
 
-Open the DMG and drag Molly into Applications. If you’re coming from 0.1.x, back up your data first. Chat migration from earlier builds hasn’t been verified.
+Quit Molly and back up `~/.molly`, `~/Library/Application Support/molly`, and `~/Library/Application Support/com.chloevpin.molly` if present. Open the new DMG, drag Molly into Applications, and choose **Replace**. Keep your data folders.
+
+On first launch, Molly backs up the workspace and imports 0.1.2 chats and supported preferences. It keeps chats created in 0.2.0. If the old database is busy, quit the older app and reopen the replacement to retry.
 
 This build is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks the first launch, read [Apple’s guidance](https://support.apple.com/en-us/102445) before choosing **Open Anyway** in System Settings → Privacy & Security.
 
-The ZIP and YAML files are for updates. For Intel Macs, use [Molly 0.1.2](https://github.com/ChloeVPin/Molly-releases/releases/download/v0.1.2/Molly-0.1.2-Intel.dmg).
+The ZIP and YAML files are for updates. Windows and Linux builds are coming soon.
 
 [All releases](https://github.com/ChloeVPin/Molly-releases/releases) · [Contact support](mailto:hello@trymollyai.com)
