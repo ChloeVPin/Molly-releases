@@ -10,7 +10,10 @@ Downloads and release notes for Molly, a closed-source Mac app that runs coding 
 
 Molly isn't notarized by Apple, so macOS may block the first launch. [How to open it](https://support.apple.com/en-us/102445)
 
-<img src="assets/workspace.png" alt="Four chats side by side in Molly, one each for Claude Code, Codex, OpenCode and Pi" width="480">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workspace-dark.webp">
+  <img src="assets/workspace-light.webp" alt="Molly's window with four sample chats about one project, side by side. Claude Code fixes a reminder time, Codex adds a search box, OpenCode speeds up the tests and Pi writes release notes." width="830">
+</picture>
 
 Molly is free and closed source. This repository holds its downloads and release notes. [Terms](https://trymollyai.com/terms)
 
